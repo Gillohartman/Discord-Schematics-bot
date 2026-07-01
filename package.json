@@ -1,0 +1,17 @@
+{
+  "name": "kelpi-schematics-bot",
+  "version": "1.0.0",
+  "description": "Discord bot that browses the KELPI / DonutSMP schematic library live from Firestore.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "firebase": "^10.12.5"
+  }
+}
